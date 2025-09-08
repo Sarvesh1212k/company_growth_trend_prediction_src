@@ -1,0 +1,80 @@
+{
+    "logged_in": true,
+    "username": "ab",
+    "current_page": "Dashboard",
+    "user_data": {
+        "ab": {
+            "chat_history": [
+                [
+                    "You",
+                    "give me 2 link",
+                    "2025-09-08 14:04:53"
+                ],
+                [
+                    "Bot",
+                    "1. Society Pass Incorporated - Common Stock \u2192 https://finance.yahoo.com/quote/SOPA\n2. Defiance Daily Target 2X Long VST ETF \u2192 https://finance.yahoo.com/quote/VSTL",
+                    "2025-09-08 14:04:53"
+                ]
+            ],
+            "dashboard_df": {
+                "Year": [
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                ],
+                "Revenue": [
+                    519885.0,
+                    5635553.0,
+                    8171635.0,
+                    7105530.0
+                ],
+                "Profit": [
+                    -190798.0,
+                    966973.0,
+                    2469990.0,
+                    1862914.0
+                ]
+            },
+            "dashboard_link": "https://finance.yahoo.com/quote/SOPA",
+            "dashboard_symbol": "SOPA",
+            "dashboard_name": "Society Pass Incorporated",
+            "dashboard_history": [
+                {
+                    "time": "2025-09-08 14:05:04",
+                    "symbol": "SOPA",
+                    "name": "Society Pass Incorporated",
+                    "link": "https://finance.yahoo.com/quote/SOPA"
+                }
+            ]
+        },
+        "Hell": {
+            "chat_history": [
+                [
+                    "You",
+                    "give me 1 link",
+                    "2025-09-08 14:06:25"
+                ],
+                [
+                    "Bot",
+                    "1. Bold Eagle Acquisition Corp. - Class A Ordinary Shares \u2192 https://finance.yahoo.com/quote/BEAG",
+                    "2025-09-08 14:06:25"
+                ]
+            ],
+            "dashboard_df": null,
+            "dashboard_link": "https://finance.yahoo.com/quote/BEAG",
+            "dashboard_symbol": "BEAG",
+            "dashboard_name": "Bold Eagle Acquisition Corp.",
+            "dashboard_history": [
+                {
+                    "time": "2025-09-08 14:06:31",
+                    "symbol": "BEAG",
+                    "name": "Bold Eagle Acquisition Corp.",
+                    "link": "https://finance.yahoo.com/quote/BEAG"
+                }
+            ]
+        }
+    },
+    "show_reset": false,
+    "reset_email": ""
+}
